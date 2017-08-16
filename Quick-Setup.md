@@ -1,6 +1,5 @@
-# Spigot Setup
 
-### Single server
+## Single server
 
 ***
 
@@ -12,7 +11,7 @@
 6. Open the GUI with **/yt**
 7. As Admin manage your Youtubers in **/panel**
 
-### Multiple servers/BungeeCord
+## Multiple servers/BungeeCord
 
 ***
 
