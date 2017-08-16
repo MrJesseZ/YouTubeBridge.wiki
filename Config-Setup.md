@@ -19,7 +19,7 @@ This are the default settings in the config.
 | --- | :-------------: |
 | ranks: | test |
 | default: |  |
-| :---: |  |
+| :-------------: |  |
 | name: `'&5Youtube Rank'` |  |
 | subs: `10` |  |
 | views: `20` |  |
