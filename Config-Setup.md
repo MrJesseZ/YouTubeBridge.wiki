@@ -78,22 +78,33 @@ This are the default settings in the config.
 ![](http://i.imgur.com/Ss5tMDr.png)
 
 
+***
+
+
 ## Special Video's
 
 As you maybe already have seen in the config you can let YouTubers have Special Video's.
 http://i.imgur.com/ARF52CT.png
 
-##### What does that mean?
+### **What does that mean?**
 
 If YouTubers want to confirm the Requirements of the YouTube Rank or the next YouTube Rank they need to make a Video with a specific text.
 
-Default it is set to NONE so YouTubers don't have to do anything to Requir it but what you can do is let them set the Server Ip in the Title or Description. 
+**Default** it is set to _NONE_ so YouTubers **don't** have to do anything to Requir it but what you can do is let them set the **Server Ip** in the **Title** or **Description**. 
 
 http://i.imgur.com/NNi0p07.png
 
 for example I used my server Name and IP.
 
-##### But what does the YouTuber needs to do?
+### **But what does the YouTuber needs to do?**
+
+When you set the **Title** and the **Description** they need to Requir both. **_When 1 of them is missing it will not be confirmed by the plugin!!_**
+
+http://i.imgur.com/UvaKAoo.png
+
+http://i.imgur.com/a9i9Dtg.png
+
+
 
 
 
