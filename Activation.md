@@ -13,7 +13,7 @@
 ![](http://i.imgur.com/5bN90OX.png)
 
 5. Go to YouTube and find your **Channel Link**.
-![](http://i.imgur.com/0U64KQW.png)
+![](http://i.imgur.com/pHdT7W9.png)
 
 6. Copy the link with **CTRL+C** and place it in your minecraft chat with **CTRL+V**.
 ![](http://i.imgur.com/ugcAPrQ.png)
