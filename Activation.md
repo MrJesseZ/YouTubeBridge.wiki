@@ -1,3 +1,4 @@
+![](http://i.imgur.com/PTPNV6U.png)
 # How to activate your YouTube Rank?
 
 1. First of all use the command **/yt**. This will open a GUI to activate your account.
