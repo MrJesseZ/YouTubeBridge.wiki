@@ -14,28 +14,20 @@ This are the default settings in the config.
 ### Rank setup.
 ***
 
-
 | Config | Example | 
-| --- | :-------------: |
-| ranks: | test |
-| default: |  |
-| :-------------: |  |
-| name: `'&5Youtube Rank'` |  |
-| subs: `10` |  |
-| views: `20` |  |
-| videos: `2` |  |
-| averageviews: `5` |  |
-| specialvideos: `1` |  |
-| promote: |  |
-| `- upc updategroup {Player} YouTube` |  |
-| demote: |  |
-| `- upc updategroup {Player} Stone` |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| --- | --- |
+| name: `'&5Youtube Rank'` | name: `'&5Youtube Rank'` |
+| subs: `10` | subs: `50` |
+| views: `20` | views: `2000` |
+| videos: `2` | videos: `10` |
+| averageviews: `5` | averageviews: `5` |
+| specialvideos: `0` | specialvideos: `0` |
+| promote: | promote: |
+| `- give {Player} DIAMOND` | `- upc updategroup {Player} YouTube` |
+| demote: | demote: |
+| `give {Player} IRON_INGOT` | `- upc updategroup {Player} User` |
 
-
+**_For this Example we used the Permission Plugin UltraPermission but use the command you need for your own permission plugin to give the player the YouTube Rank._**
 
 
 
