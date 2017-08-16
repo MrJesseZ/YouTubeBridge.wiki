@@ -3,8 +3,8 @@
 | **Video's** |
 | --- |
 | **Spanish Video by maxmar628** |
-| _https://youtu.be/nl__RTfnGpQ_ |
+| _[Click Here](https://youtu.be/nl__RTfnGpQ)_ |
 | **German Video by TheGamingChris** |
-| _https://youtu.be/n8Tsz24r9yE_ |
+| _[Click Here](https://youtu.be/n8Tsz24r9yE)_ |
 | **Turkish Video by LordsOfKeçi** | 
-| _https://youtu.be/BS98b_QcJ9s_ |
+| _[Click Here](https://youtu.be/BS98b_QcJ9s)_ |
