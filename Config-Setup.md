@@ -16,8 +16,8 @@ This are the default settings in the config.
 
 
 | Config | Example | 
-| --- | --- |
-| ranks: |  |
+| --- | :-------------: |
+| ranks: | test |
 | default: |  |
 | :---: |  |
 | name: `'&5Youtube Rank'` |  |
