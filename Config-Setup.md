@@ -84,7 +84,7 @@ This are the default settings in the config.
 ## Special Video's
 
 As you maybe already have seen in the config you can let YouTubers have Special Video's.
-http://i.imgur.com/ARF52CT.png
+![](http://i.imgur.com/ARF52CT.png)
 
 ### **What does that mean?**
 
