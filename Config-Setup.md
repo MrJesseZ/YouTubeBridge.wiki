@@ -15,8 +15,8 @@ This are the default settings in the config.
 ***
 
 | Config | Example | Explanation |
-| --- | --- | :---: |
-| name: `'&5Youtube Rank'` | name: `'&5Youtuber'` | <- Take a Name you want. This will chown in the GUI. |
+| --- | --- | ---: |
+| name: `'&5Youtube Rank'` | name: `'&5Youtuber'` | <- Take a Name you want. This will shown in the GUI. |
 | subs: `10` | subs: `50` | <- Change the **value**. |
 | views: `20` | views: `2000` | <- Change the **value**. |
 | videos: `2` | videos: `10` | <- Change the **value**. |
@@ -35,29 +35,29 @@ This are the default settings in the config.
 ***
 
 | Ranks | Explanation |
-| --- | :---: |
+| --- | ---: |
 | Default: | Keep Default for your **First YouTube Rank** | 
-| name: `'&5Youtuber'` | <- Take a Name you want. This will chown in the GUI. |
+| name: `'&5Uploader'` | <- Take a Name you want. This will shown in the GUI. |
 | subs: `10` | <- Change the **value**. |
 | views: `20` | <- Change the **value**. |
 | videos: `2` | <- Change the **value**. |
 | averageviews: `5` | <- Change the **value**. |
 | specialvideos: `0` | <- Change the **value**. |
 | promote: |  |
-| `- upc updategroup {Player} YouTuber` | <- Permission command |
+| `- upc updategroup {Player} Uploader` | <- Permission command |
 | demote: |  |
 | `- upc updategroup {Player} User` | <- Permission command |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Youtuber: | <- Now you can set the next name. _(now shown in the GUI)_ |
+| name: `'&5YouTuber'` | <- Set this to a Higher YouTube Rank of your server. |
+| subs: `100` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| views: `2000` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| videos: `75` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| averageviews: `10` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| specialvideos: `1` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| promote: |  |
+| `- upc updategroup {Player} YouTuber` | <- set this command to the next YouTube Rank so they will het protion when they reach the requirements. |
+| demote: |  |
+| `- upc updategroup {Player} Uploader` | <- set this command to the lower YouTube Rank when the YouTuber no longer complete the Requirements. |
 |  |  |
 |  |  |
 |  |  |
