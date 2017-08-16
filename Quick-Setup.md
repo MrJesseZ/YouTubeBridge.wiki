@@ -1,8 +1,6 @@
 
 ## Single server
 
-***
-
 1. Stop your Server.
 2. Drag **YouTubeBridge.jar** on your Server.
 3. Start your Server.
@@ -12,8 +10,6 @@
 7. As Admin manage your Youtubers in **/panel**
 
 ## Multiple servers/BungeeCord
-
-***
 
 1. Stop your Servers.
 2. Drag **YouTubeBridge.jar** on your Servers.
