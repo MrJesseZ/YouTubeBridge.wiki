@@ -30,6 +30,35 @@ This are the default settings in the config.
 **_For this Example we used the Permission Plugin UltraPermission but use the command you need for your own permission plugin to give the player the YouTube Rank._**
 
 
+### Multiple Ranks
+
+***
+
+| Ranks | Explanation |
+| --- | :---: |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+
+
 
 
 
