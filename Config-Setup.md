@@ -80,7 +80,20 @@ This are the default settings in the config.
 
 ## Special Video's
 
+As you maybe already have seen in the config you can let YouTubers have Special Video's.
+http://i.imgur.com/ARF52CT.png
 
+##### What does that mean?
+
+If YouTubers want to confirm the Requirements of the YouTube Rank or the next YouTube Rank they need to make a Video with a specific text.
+
+Default it is set to NONE so YouTubers don't have to do anything to Requir it but what you can do is let them set the Server Ip in the Title or Description. 
+
+http://i.imgur.com/NNi0p07.png
+
+for example I used my server Name and IP.
+
+##### But what does the YouTuber needs to do?
 
 
 
