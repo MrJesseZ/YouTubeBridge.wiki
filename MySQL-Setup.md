@@ -18,4 +18,4 @@ When you did this you can easy set a permission **through all** your server so y
 
 ## How does it looks like in MySQL DataBase?
 
-![](http://i.imgur.com/FDbeen7.png)
+![](http://i.imgur.com/M7qOug8.png)
