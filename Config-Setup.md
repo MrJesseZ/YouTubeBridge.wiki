@@ -16,14 +16,14 @@ This are the default settings in the config.
 
 | Config | Example | Explanation |
 | --- | --- | :---: |
-| name: `'&5Youtube Rank'` | name: `'&5Youtube Rank'` | <- Take a Name you want. |
+| name: `'&5Youtube Rank'` | name: `'&5Youtuber'` | <- Take a Name you want. This will chown in the GUI. |
 | subs: `10` | subs: `50` | <- Change the **value**. |
 | views: `20` | views: `2000` | <- Change the **value**. |
 | videos: `2` | videos: `10` | <- Change the **value**. |
 | averageviews: `5` | averageviews: `5` | <- Change the **value**. |
 | specialvideos: `0` | specialvideos: `0` | <- Change the **value**. |
 | promote: | promote: |  |
-| `- give {Player} DIAMOND` | `- upc updategroup {Player} YouTube` | <- Permission command |
+| `- give {Player} DIAMOND` | `- upc updategroup {Player} YouTuber` | <- Permission command |
 | demote: | demote: |  |
 | `give {Player} IRON_INGOT` | `- upc updategroup {Player} User` | <- Permission command |
 
@@ -36,10 +36,17 @@ This are the default settings in the config.
 
 | Ranks | Explanation |
 | --- | :---: |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Default: | Keep Default for your **First YouTube Rank** | 
+| name: `'&5Youtuber'` | <- Take a Name you want. This will chown in the GUI. |
+| subs: `10` | <- Change the **value**. |
+| views: `20` | <- Change the **value**. |
+| videos: `2` | <- Change the **value**. |
+| averageviews: `5` | <- Change the **value**. |
+| specialvideos: `0` | <- Change the **value**. |
+| promote: |  |
+| `- upc updategroup {Player} YouTuber` | <- Permission command |
+| demote: |  |
+| `- upc updategroup {Player} User` | <- Permission command |
 |  |  |
 |  |  |
 |  |  |
