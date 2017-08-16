@@ -92,7 +92,7 @@ If YouTubers want to confirm the Requirements of the YouTube Rank or the next Yo
 
 **Default** it is set to _NONE_ so YouTubers **don't** have to do anything to Requir it but what you can do is let them set the **Server Ip** in the **Title** or **Description**. 
 
-http://i.imgur.com/NNi0p07.png
+![](http://i.imgur.com/NNi0p07.png)
 
 for example I used my server Name and IP.
 
@@ -100,9 +100,9 @@ for example I used my server Name and IP.
 
 When you set the **Title** and the **Description** they need to Requir both. **_When 1 of them is missing it will not be confirmed by the plugin!!_**
 
-http://i.imgur.com/UvaKAoo.png
+![](http://i.imgur.com/UvaKAoo.png)
 
-http://i.imgur.com/a9i9Dtg.png
+![](http://i.imgur.com/a9i9Dtg.png)
 
 
 
