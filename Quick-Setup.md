@@ -1,4 +1,4 @@
-
+![](http://i.imgur.com/PTPNV6U.png)
 ## Single server
 
 1. Stop your Server.
