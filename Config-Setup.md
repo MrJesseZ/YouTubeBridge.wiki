@@ -23,9 +23,9 @@ This are the default settings in the config.
 | averageviews: `5` | averageviews: `5` | <- Change the **value**. |
 | specialvideos: `0` | specialvideos: `0` | <- Change the **value**. |
 | promote: | promote: |  |
-| `- give {Player} DIAMOND` | `- upc updategroup {Player} YouTube` | <- Permission command to set a player to a Group/Rank |
+| `- give {Player} DIAMOND` | `- upc updategroup {Player} YouTube` | <- Permission command |
 | demote: | demote: |  |
-| `give {Player} IRON_INGOT` | `- upc updategroup {Player} User` | <- Permission command to set a player to a Group/Rank  |
+| `give {Player} IRON_INGOT` | `- upc updategroup {Player} User` | <- Permission command |
 
 **_For this Example we used the Permission Plugin UltraPermission but use the command you need for your own permission plugin to give the player the YouTube Rank._**
 
