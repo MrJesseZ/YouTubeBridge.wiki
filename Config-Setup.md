@@ -11,22 +11,29 @@ This are the default settings in the config.
 ![](http://i.imgur.com/bKEQ1yP.png)
 
 
-### Setup your config.
+### Rank setup.
 ***
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+| Config | Example | 
+| --- | --- |
+| ranks: |  |
+| default: |  |
+| :---: |  |
+| name: `'&5Youtube Rank'` |  |
+| subs: `10` |  |
+| views: `20` |  |
+| videos: `2` |  |
+| averageviews: `5` |  |
+| specialvideos: `1` |  |
+| promote: |  |
+| `- upc updategroup {Player} YouTube` |  |
+| demote: |  |
+| `- upc updategroup {Player} Stone` |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 
 
