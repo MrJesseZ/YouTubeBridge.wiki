@@ -17,11 +17,11 @@ This are the default settings in the config.
 | Config | Example | Explanation |
 | --- | --- | :---: |
 | name: `'&5Youtube Rank'` | name: `'&5Youtube Rank'` | <- Take a Name you want. |
-| subs: `10` | subs: `50` | <- Change the value to wat you want for your lowest Rank |
-| views: `20` | views: `2000` | <- Change the value to wat you want for your lowest Rank |
-| videos: `2` | videos: `10` | <- Change the value to wat you want for your lowest Rank |
-| averageviews: `5` | averageviews: `5` | <- Change the value to wat you want for your lowest Rank |
-| specialvideos: `0` | specialvideos: `0` | <- Change the value to wat you want for your lowest Rank |
+| subs: `10` | subs: `50` | <- Change the value to wat you want for your Rank |
+| views: `20` | views: `2000` | <- Change the value to wat you want for your Rank |
+| videos: `2` | videos: `10` | <- Change the value to wat you want for your Rank |
+| averageviews: `5` | averageviews: `5` | <- Change the value to wat you want for your Rank |
+| specialvideos: `0` | specialvideos: `0` | <- Change the value to wat you want for your Rank |
 | promote: | promote: |  |
 | `- give {Player} DIAMOND` | `- upc updategroup {Player} YouTube` | <- Permission command to set a player to a Group/Rank |
 | demote: | demote: |  |
