@@ -78,6 +78,8 @@ This are the default settings in the config.
 ![](http://i.imgur.com/Ss5tMDr.png)
 
 
+## Special Video's
+
 
 
 
