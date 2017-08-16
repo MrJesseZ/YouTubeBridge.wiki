@@ -29,8 +29,11 @@ This are the default settings in the config.
 
 **_For this Example we used the Permission Plugin UltraPermission but use the command you need for your own permission plugin to give the player the YouTube Rank._**
 
+#### Example
+![](http://i.imgur.com/LL1dbMb.png)
 
-### Multiple Ranks
+
+## Multiple Ranks
 
 ***
 
@@ -58,13 +61,21 @@ This are the default settings in the config.
 | `- upc updategroup {Player} YouTuber` | <- set this command to the next YouTube Rank so they will het protion when they reach the requirements. |
 | demote: |  |
 | `- upc updategroup {Player} Uploader` | <- set this command to the lower YouTube Rank when the YouTuber no longer complete the Requirements. |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Youtubestar: | <- Now you can set the next name. _(now shown in the GUI)_ |
+| name: `'&5YouTubeStar'` | <- Set this to a Higher YouTube Rank of your server. |
+| subs: `10000` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| views: `200000` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| videos: `125` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| averageviews: `100` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| specialvideos: `10` | <- you can set the Requirements higher then the first one to let YouTubers get promoted when they reach this **new Requirements** |
+| promote: |  |
+| `- upc updategroup {Player} YouTubeStar` | <- set this command to the next YouTube Rank so they will het protion when they reach the requirements. |
+| demote: |  |
+| `- upc updategroup {Player} YouTuber` | <- set this command to the lower YouTube Rank when the YouTuber no longer complete the Requirements. |
 
 
+#### Example
+![](http://i.imgur.com/Ss5tMDr.png)
 
 
 
