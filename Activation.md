@@ -17,6 +17,7 @@
 
 6. Copy the link with **CTRL+C** and place it in your minecraft chat with **CTRL+V**.
 ![](http://i.imgur.com/ZoGsaPt.png)
+_**(You see that **My Channel** can not confirm the right Requirement so it will **not Activate**, **but** when you can **confirm the Requirements** then it will activate!)**_
 
 7. Press Enter
 
