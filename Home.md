@@ -8,3 +8,5 @@
 | _[Click Here](https://youtu.be/n8Tsz24r9yE)_ |
 | **Turkish Video by LordsOfKeçi** | 
 | _[Click Here](https://youtu.be/BS98b_QcJ9s)_ |
+| **Czech Video by Jarda Jarax** | 
+| _[Click Here](https://www.youtube.com/watch?v=Zliw3077gX0&feature=youtu.be)_ |
