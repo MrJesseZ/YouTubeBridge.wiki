@@ -1,4 +1,4 @@
-
+![](http://i.imgur.com/PTPNV6U.png)
 
 # How to get support on Discord?
 
