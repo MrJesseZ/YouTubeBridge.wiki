@@ -19,8 +19,8 @@ _**--Don't copy this key it will not work for you!!--**_
 
 4. Send the Key in the [DiscordChat](https://discord.gg/YKYBwFq) _`#verification`_
 
-5. Once you placed the key in the Chat you will get **access** to the **support channel** of UltraPermission
+5. Once you placed the key in the Chat you will get **access** to the **support channel** of YouTubeBridge
 
 ![](https://i.imgur.com/AtHOgsX.png)
 
-6. When this is done the **Supporters** and **TechXcrafter** can help you with ploblems/bugs/errors and other stuff that has to do with UltraPermission
+6. When this is done the **Supporters** and **TechXcrafter** can help you with ploblems/bugs/errors and other stuff that has to do with YouTubeBridge
