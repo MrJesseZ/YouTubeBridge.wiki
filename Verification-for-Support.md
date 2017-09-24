@@ -23,4 +23,4 @@ _**--Don't copy this key it will not work for you!!--**_
 
 ![](https://i.imgur.com/AtHOgsX.png)
 
-6. When this is done the **Supporters** and **TechXcrafter** can help you with ploblems/bugs/errors and other stuff that has to do with YouTubeBridge
+6. When you are verified you can ask us in the #YoutubeBridge Channel for help
