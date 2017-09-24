@@ -25,4 +25,4 @@
 ![](http://i.imgur.com/ylmE5kT.png)
 _**(for example I am using my YouTube Channel and my Minecraft Name, but it will not work when you copy my data to use it for your own!)**_
 
-9. You should get a message in a **view second** in the minecraft chat that your account **has activated**.
+9. You should get a message in a **few seconds** in the minecraft chat that your account **has been activated**.
