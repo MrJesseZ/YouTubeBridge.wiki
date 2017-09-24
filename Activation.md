@@ -4,7 +4,7 @@
 1. First of all use the command **/yt**. This will open a GUI to activate your account.
 ![](http://i.imgur.com/LTiRKun.png)
 
-2. Look What the **Requirement** are for the YouTube Rank.
+2. Look what the **Requirements** are for the YouTube Rank.
 ![](http://i.imgur.com/AakP757.png)
 
 3. Click on the Button to Continue.
@@ -21,7 +21,7 @@
 
 7. Press Enter
 
-8. Now you need to add **yt:[Minecraftname]** in your YouTube Discription.
+8. Now you need to add **yt:[Minecraftname]** to your YouTube Description.
 ![](http://i.imgur.com/ylmE5kT.png)
 _**(for example I am using my YouTube Channel and my Minecraft Name, but it will not work when you copy my data to use it for your own!)**_
 
